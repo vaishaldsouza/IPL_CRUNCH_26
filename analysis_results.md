@@ -14,7 +14,8 @@ The Jupyter Notebook `IPL_Crunch_26 (2).ipynb` has been fully configured and upd
   * **Chi² Statistic**: `0.1987`
   * **p-value**: `0.6558` (p > 0.05)
   * **Conclusion**: **Not statistically significant.** The toss advantage is practically indistinguishable from a coin flip. The toss gives a choice of strategy, not a win guarantee.
-* **Saved Chart**: `charts/chart1_toss_impact.png`
+
+![Toss Impact Chart](charts/chart1_toss_impact.png)
 
 > [!NOTE]
 > Plain English: A toss winner's edge is only 0.5% above pure 50/50 chance.
@@ -27,7 +28,8 @@ We compared the average runs scored by winning teams versus losing teams across 
 * **Middle Overs (Overs 7–15)**: Winners averaged **+7.0** runs more than losers.
 * **Death Overs (Overs 16–20)**: Winners averaged **+3.1** runs more than losers.
 * **Conclusion**: Contrary to common belief that matches are solely won at the death, the **Middle Overs (Overs 7–15)** show the largest gap (+7.0 runs) separating winners from losers in this dataset.
-* **Saved Chart**: `charts/chart2_phase_analysis.png`
+
+![Phase Analysis Chart](charts/chart2_phase_analysis.png)
 
 ---
 
@@ -51,7 +53,7 @@ We compared the average runs scored by winning teams versus losing teams across 
 | 4 | **DJ Bravo** | 207 | 8.08 |
 | 5 | **JJ Bumrah** | 207 | 7.26 |
 
-* **Saved Chart**: `charts/chart3_top_players.png`
+![Top Players Chart](charts/chart3_top_players.png)
 
 ---
 
@@ -59,7 +61,8 @@ We compared the average runs scored by winning teams versus losing teams across 
 * **The Finding**: The team with the highest match win rate (**Royal Challengers Bengaluru**, with **61.5%** wins in matches where they played) only won the toss **48.7%** of the time.
 * **Correlation**: The Pearson correlation coefficient between toss win % and match win % is **r = 0.208**.
 * **Interpretation**: There is a **weak correlation** between toss luck and franchise success, proving that long-term dynasty success is determined by team composition and execution rather than coin flips.
-* **Saved Chart**: `charts/chart4_dynasty_vs_toss.png`
+
+![Dynasty vs Toss Chart](charts/chart4_dynasty_vs_toss.png)
 
 ---
 
@@ -68,9 +71,9 @@ We compared the average runs scored by winning teams versus losing teams across 
 The execution completed successfully, creating the following outputs in your workspace directory:
 1. **`IPL_Crunch_26 (2).ipynb`**: The updated Jupyter Notebook with column-override configuration.
 2. **`charts/`**: Folder containing high-resolution PNG plots:
-   * [chart1_toss_impact.png](file:///D:/IPL/charts/chart1_toss_impact.png)
-   * [chart2_phase_analysis.png](file:///D:/IPL/charts/chart2_phase_analysis.png)
-   * [chart3_top_players.png](file:///D:/IPL/charts/chart3_top_players.png)
-   * [chart4_dynasty_vs_toss.png](file:///D:/IPL/charts/chart4_dynasty_vs_toss.png)
+   * [chart1_toss_impact.png](charts/chart1_toss_impact.png)
+   * [chart2_phase_analysis.png](charts/chart2_phase_analysis.png)
+   * [chart3_top_players.png](charts/chart3_top_players.png)
+   * [chart4_dynasty_vs_toss.png](charts/chart4_dynasty_vs_toss.png)
 3. **`IPL_Crunch_26_Charts.zip`**: ZIP archive of all the generated charts.
 4. **`run_analysis.py`**: A convenient runner script you can use to re-execute the notebook analysis from the CLI at any time.
