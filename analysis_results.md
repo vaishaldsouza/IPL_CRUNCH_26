@@ -1,4 +1,4 @@
-# 🏏 IPL Crunch '26 — Sports Analytics Report
+#  IPL Crunch '26: Sports Analytics Report
 
 The sports analytics report has been generated successfully using the uploaded ball-by-ball dataset (`att_0_1778303821_c3a907.csv` containing **289,673 rows** of delivery data across **1,218 matches**). 
 
@@ -6,7 +6,7 @@ The Jupyter Notebook `IPL_Crunch_26 (2).ipynb` has been fully configured and upd
 
 ---
 
-## 📈 Key Findings Summary
+##  Key Findings Summary
 
 ### 1. Does Winning the Toss Give an Advantage?
 * **Win Rate**: Toss winners won **615** out of **1,218** matches (**50.5%**).
@@ -35,7 +35,7 @@ We compared the average runs scored by winning teams versus losing teams across 
 
 ### 3. Top 5 Batters & Bowlers (All Seasons)
 
-#### 🏏 Top Batters (by Total Runs)
+####  Top Batters (by Total Runs)
 | # | Batter | Total Runs | Balls Faced | Strike Rate |
 |---|--------|------------|-------------|-------------|
 | 1 | **V Kohli** | 9,050 | 6,942 | 130.4 |
@@ -44,7 +44,7 @@ We compared the average runs scored by winning teams versus losing teams across 
 | 4 | **DA Warner** | 6,567 | 4,849 | 135.4 |
 | 5 | **KL Rahul** | 5,680 | 4,205 | 135.1 |
 
-#### 🎳 Top Bowlers (by Wickets, min. 60 balls faced)
+####  Top Bowlers (by Wickets, min. 60 balls faced)
 | # | Bowler | Wickets | Economy Rate |
 |---|--------|---------|--------------|
 | 1 | **YS Chahal** | 238 | 7.91 |
@@ -66,7 +66,7 @@ We compared the average runs scored by winning teams versus losing teams across 
 
 ---
 
-## 📁 Generated Deliverables
+##  Generated Deliverables
 
 The execution completed successfully, creating the following outputs in your workspace directory:
 1. **`IPL_Crunch_26 (2).ipynb`**: The updated Jupyter Notebook with column-override configuration.

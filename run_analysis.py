@@ -22,9 +22,9 @@ for cell in nb.get("cells", []):
     if cell.get("cell_type") == "code":
         source_str = "".join(cell.get("source", []))
         if "files.upload()" in source_str:
-            source_str = f"CSV_PATH = '{csv_name}'\nprint(f'Local — reading: {{CSV_PATH}}')\ndf = pd.read_csv(CSV_PATH, low_memory=False)\nprint(f'Loaded: {{df.shape[0]:,}} rows x {{df.shape[1]}} columns')\nprint(f'Columns: {{df.columns.tolist()}}')\n"
+            source_str = f"CSV_PATH = '{csv_name}'\nprint(f'Local: reading: {{CSV_PATH}}')\ndf = pd.read_csv(CSV_PATH, low_memory=False)\nprint(f'Loaded: {{df.shape[0]:,}} rows x {{df.shape[1]}} columns')\nprint(f'Columns: {{df.columns.tolist()}}')\n"
         if "cfiles.download" in source_str:
-            source_str = "import os, zipfile\ncharts = sorted(os.listdir('charts'))\nwith zipfile.ZipFile('IPL_Crunch_26_Charts.zip', 'w') as zf:\n    for c in charts:\n        zf.write(f'charts/{c}')\nprint('Charts saved in ./charts/ — zip at IPL_Crunch_26_Charts.zip')\n"
+            source_str = "import os, zipfile\ncharts = sorted(os.listdir('charts'))\nwith zipfile.ZipFile('IPL_Crunch_26_Charts.zip', 'w') as zf:\n    for c in charts:\n        zf.write(f'charts/{c}')\nprint('Charts saved in ./charts/, zip at IPL_Crunch_26_Charts.zip')\n"
         code_blocks.append(source_str)
 
 full_script = "\n\n# ==========================================\n\n".join(code_blocks)
@@ -52,7 +52,7 @@ if result.stderr:
     try:
         print(result.stderr)
     except UnicodeEncodeError:
-        print(result.stderr.encode('utf-8', errors='replace').decode(sys.stderr.encoding or 'utf-8', errors='replace'))
+        print(result.stderr.encode('utf-8', errors='replace').decode(sys.stdout.encoding or 'utf-8', errors='replace'))
 
 # Clean up temp run script
 if os.path.exists(script_path):
