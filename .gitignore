@@ -1,0 +1,12 @@
+# Exclude the large CSV dataset to keep the repository clean
+*.csv
+
+# Exclude generated ZIP file
+*.zip
+
+# Python temporary files and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
